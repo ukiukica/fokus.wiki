@@ -1,3 +1,5 @@
+## Authentication
+
 **Sign Up**
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the /signup page:
@@ -30,7 +32,7 @@
 
 ****
 
-**Camera Posts**
+## Camera Posts
 * As a logged-in user or a guest, I should be able to see the list of all cameras in the database.
   * When I click on a camera post, a page should open with the associated camera specs, photos, quantity, and reviews.
 * As a logged-in user, I should be able to create a camera post with the list of specifications, the price, and the quantity of the camera.
@@ -39,7 +41,7 @@
 
 ****
 
-**Reviews**
+## Reviews
 * As a logged-in user or a guest, I should be able to view reviews associated with a camera post.
 * Additionally, as a logged-in user I should be able to create, edit, and delete reviews.
   * When I click on a camera post, I should be able to view existing reviews as well as a review text box to add a review.
@@ -48,21 +50,25 @@
 
 ****
 
-**Search**
+## Search
 * As a logged-in user or a guest, I should be able to search the cameras in the database
   * I should be able to click on the search result which takes me to the associated camera post.
 
 ****
 
-**Checkout**
+## Checkout
 * As a logged-in user, I should be able to click on the *Add to Cart* button on a camera post which adds the corresponding camera to my cart.
   * I should be able to remove the camera from my cart.
   * I should be able to complete the purchase by pressing the *Checkout* button.
     * After clicking the *Checkout* button, the cart should empty out.
 
-**Purchase History**
+****
+
+## Purchase History
 * As a logged-in user, I should be able to see the list of cameras I purchased.
 
-**Wishlist**
+****
+
+## Wishlist
 * As a logged-in user, I should be able to click on the *Add to Wishlist* button on a camera post which adds the corresponding camera to my wishlist.
   * I should be able to remove the items from my wishlist.
