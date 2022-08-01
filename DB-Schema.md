@@ -1,4 +1,4 @@
-![Fokus DB_Schema 3 0](https://user-images.githubusercontent.com/98477390/177662094-328d7361-a3a3-443b-80f5-5f5fb9394af4.png)
+![Fokus DB_Schema 4 0](https://user-images.githubusercontent.com/98477390/182248753-32230324-7047-49bf-a3e3-240de99aba31.png)
 
 
 
