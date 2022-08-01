@@ -25,7 +25,7 @@
 
 ## BONUS FEATURES
 
-## Purchase History
+## Order History
 * Once the cart is cleared upon checkout, each purchased camera is added to the purchase history and linked to the ID of a user who purchased it.   
 
 ## Search
